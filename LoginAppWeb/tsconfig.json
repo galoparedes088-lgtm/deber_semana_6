@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "noImplicitOverride": true,
+    "target": "ES2022",
+    "module": "preserve",
+    "experimentalDecorators": true,
+    "isolatedModules": true
+  }
+}
